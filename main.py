@@ -15,7 +15,7 @@ class PredictRequest(BaseModel):
 
 @app.get("/")
 def root():
-    return {"message": "Iris ML API is running"}
+    return {"message": "Iris ML API is running - v2"}
 
 @app.post("/predict")
 def predict(request: PredictRequest):
